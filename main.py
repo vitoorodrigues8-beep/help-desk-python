@@ -19,6 +19,7 @@ def salvar_chamados():
 
 def exibir_menu():
     print("\n===== SISTEMA HELP DESK =====")
+    print("Desenvolvido por José Vitor")
     print("1 - Abrir chamado")
     print("2 - Listar chamados")
     print("3 - Resolver chamado")
